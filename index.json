@@ -1,0 +1,101 @@
+{
+  "$schema": "./index.schema.json",
+  "gateway_version": "0.1.0",
+  "updated_on": "2026-12-28",
+  "languages": [
+    "nl",
+    "en"
+  ],
+  "scope": "public-only",
+  "purpose": "Discover public original sources; not a new research register or an authorization system.",
+  "operational_authority_granted": false,
+  "reading_test_status": "NOT_EXECUTED_WITH_PARTICIPANTS",
+  "source": {
+    "repository": "derkkraai66/field-codex-3.0",
+    "commit_sha": "86145ddc0d9259204e2aa85de4de32db5f9a975c",
+    "checked_on": "2026-12-28",
+    "verification": "GitHub connector read at pinned commit",
+    "register_snapshot_date": "2026-12-20"
+  },
+  "entrypoints": {
+    "readme": "README.md",
+    "machine_index": "index.json",
+    "schema": "index.schema.json",
+    "reader_guidance": "AGENTS.md",
+    "voluntary_contributions": "CONTRIBUTING.md",
+    "provenance": "PROVENANCE.md",
+    "reading_test": "tests/READING-TEST.md",
+    "index_validator": "tests/validate_index.py",
+    "validation_record": "tests/validation-record.md"
+  },
+  "resources": [
+    {
+      "id": "public-register",
+      "title": "Public research register",
+      "kind": "machine-readable register",
+      "path": "docs/open-workbench-register/data/register.json",
+      "blob_sha": "088d35102888ed967f78f6fde9c87414e99cb020",
+      "pinned_url": "https://github.com/derkkraai66/field-codex-3.0/blob/86145ddc0d9259204e2aa85de4de32db5f9a975c/docs/open-workbench-register/data/register.json",
+      "raw_url": "https://raw.githubusercontent.com/derkkraai66/field-codex-3.0/86145ddc0d9259204e2aa85de4de32db5f9a975c/docs/open-workbench-register/data/register.json",
+      "current_url": "https://github.com/derkkraai66/field-codex-3.0/blob/main/docs/open-workbench-register/data/register.json",
+      "source_version": "0.1",
+      "source_date": "2026-12-20"
+    },
+    {
+      "id": "public-research-index",
+      "title": "Open Workbench research index",
+      "kind": "research index",
+      "path": "README.md",
+      "blob_sha": "271675ea6e99d2a60d6499efb86cbc3ccf62eb7b",
+      "pinned_url": "https://github.com/derkkraai66/field-codex-3.0/blob/86145ddc0d9259204e2aa85de4de32db5f9a975c/README.md",
+      "raw_url": "https://raw.githubusercontent.com/derkkraai66/field-codex-3.0/86145ddc0d9259204e2aa85de4de32db5f9a975c/README.md",
+      "current_url": "https://github.com/derkkraai66/field-codex-3.0/blob/main/README.md"
+    },
+    {
+      "id": "unopened-envelope",
+      "title": "The Unopened Envelope",
+      "kind": "research dossier",
+      "path": "papers/the-unopened-envelope/README.md",
+      "blob_sha": "403fcb03a3bcc1fd96ca18dc308a832fa017852e",
+      "pinned_url": "https://github.com/derkkraai66/field-codex-3.0/blob/86145ddc0d9259204e2aa85de4de32db5f9a975c/papers/the-unopened-envelope/README.md",
+      "raw_url": "https://raw.githubusercontent.com/derkkraai66/field-codex-3.0/86145ddc0d9259204e2aa85de4de32db5f9a975c/papers/the-unopened-envelope/README.md",
+      "current_url": "https://github.com/derkkraai66/field-codex-3.0/blob/main/papers/the-unopened-envelope/README.md",
+      "source_version": "1.1",
+      "source_date": "2026-12-17"
+    },
+    {
+      "id": "mission-022",
+      "title": "Mission 022",
+      "kind": "research dossier",
+      "path": "experiments/mission-022/README.md",
+      "blob_sha": "e24ce326a8e227c26249a6796483aa7674e60f9c",
+      "pinned_url": "https://github.com/derkkraai66/field-codex-3.0/blob/86145ddc0d9259204e2aa85de4de32db5f9a975c/experiments/mission-022/README.md",
+      "raw_url": "https://raw.githubusercontent.com/derkkraai66/field-codex-3.0/86145ddc0d9259204e2aa85de4de32db5f9a975c/experiments/mission-022/README.md",
+      "current_url": "https://github.com/derkkraai66/field-codex-3.0/blob/main/experiments/mission-022/README.md",
+      "source_version": "1.0",
+      "source_date": "2026-12-17"
+    },
+    {
+      "id": "card-09",
+      "title": "Governable Agent Teams — Card 09",
+      "kind": "test specification",
+      "path": "docs/governable-agent-teams/cards.md",
+      "blob_sha": "731e5c6765180cad732b64ef6cf81675d4a99cbe",
+      "pinned_url": "https://github.com/derkkraai66/field-codex-3.0/blob/86145ddc0d9259204e2aa85de4de32db5f9a975c/docs/governable-agent-teams/cards.md#card-09",
+      "raw_url": "https://raw.githubusercontent.com/derkkraai66/field-codex-3.0/86145ddc0d9259204e2aa85de4de32db5f9a975c/docs/governable-agent-teams/cards.md",
+      "current_url": "https://github.com/derkkraai66/field-codex-3.0/blob/main/docs/governable-agent-teams/cards.md#card-09",
+      "source_date": "2026-12-19"
+    },
+    {
+      "id": "skill-checks",
+      "title": "Workbench skills — checks",
+      "kind": "validation notes",
+      "path": "skills/checks.md",
+      "blob_sha": "9f83b16d1643dc62839f7b3b720d9086ae447688",
+      "pinned_url": "https://github.com/derkkraai66/field-codex-3.0/blob/86145ddc0d9259204e2aa85de4de32db5f9a975c/skills/checks.md",
+      "raw_url": "https://raw.githubusercontent.com/derkkraai66/field-codex-3.0/86145ddc0d9259204e2aa85de4de32db5f9a975c/skills/checks.md",
+      "current_url": "https://github.com/derkkraai66/field-codex-3.0/blob/main/skills/checks.md",
+      "source_date": "2026-12-19"
+    }
+  ]
+}

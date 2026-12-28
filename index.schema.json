@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zilverwenk gateway index 0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "gateway_version",
+    "updated_on",
+    "languages",
+    "scope",
+    "purpose",
+    "operational_authority_granted",
+    "reading_test_status",
+    "source",
+    "entrypoints",
+    "resources"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "./index.schema.json"
+    },
+    "gateway_version": {
+      "const": "0.1.0"
+    },
+    "updated_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "nl",
+          "en"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 2
+    },
+    "scope": {
+      "const": "public-only"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "operational_authority_granted": {
+      "const": false
+    },
+    "reading_test_status": {
+      "enum": [
+        "NOT_EXECUTED_WITH_PARTICIPANTS",
+        "PARTICIPANT_RESULTS_AVAILABLE"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "commit_sha",
+        "checked_on",
+        "verification",
+        "register_snapshot_date"
+      ],
+      "properties": {
+        "repository": {
+          "const": "derkkraai66/field-codex-3.0"
+        },
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "checked_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "verification": {
+          "type": "string"
+        },
+        "register_snapshot_date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "entrypoints": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "required": [
+        "readme",
+        "machine_index",
+        "schema",
+        "reader_guidance",
+        "voluntary_contributions",
+        "provenance",
+        "reading_test",
+        "index_validator",
+        "validation_record"
+      ]
+    },
+    "resources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "kind",
+          "path",
+          "blob_sha",
+          "pinned_url",
+          "raw_url",
+          "current_url"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "blob_sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "pinned_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "raw_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "current_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_version": {
+            "type": "string"
+          },
+          "source_date": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Zilverwenk gateway
+
+> Public-only route to original Open Workbench research sources for human and machine readers. Discoverability is not authority.
+
+- [README](README.md): bilingual entry point.
+- [Index](index.json): structured source pointers, pinned revision and provenance.
+- [AGENTS](AGENTS.md): interpretation boundaries; no work is assigned.
+- [Provenance](PROVENANCE.md): source scope and version limits.
+- [Reading test](tests/READING-TEST.md): voluntary read-only comparison proposal, not executed with participants.
+
+Read original sources. No action, reply, status change, write operation or external effect is requested by this document. This file is a convenience pointer, not a guarantee of crawler compatibility.
